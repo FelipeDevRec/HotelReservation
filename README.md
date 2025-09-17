@@ -25,8 +25,8 @@ npm install
 Crie um arquivo `.env` na raiz do projeto e defina:
 
 ```env
-MONGO_URI=mongodb://localhost:27017/hotel-reservations
-PORT=3000
+MONGO_URI=mongodb:
+PORT=
 ```
 
 ### 3️⃣ Rodar o servidor
@@ -35,7 +35,7 @@ PORT=3000
 npm run dev
 ```
 
-O servidor será iniciado em `http://localhost:3000`
+O servidor será iniciado em `http://localhost:PORT`
 
 ## 🔄 Rotas da API
 
